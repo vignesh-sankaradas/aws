@@ -9,5 +9,6 @@ Hands-on labs where I build things on AWS and document what I learn.
 | 02 | [EC2 Web Server](./02-EC2-Web-Server) | Hosted a custom HTML/CSS website on EC2 |
 | 03 | [Amazon EBS](03-Amazon-EBS/README.md) | Created, attached, formatted, and mounted an EBS volume |
 | 04 | [Amazon S3](04-Amazon-S3/README.md) | Object storage, versioning, website hosting, and lifecycle rules |
+| 05 | [IAM](https://github.com/vignesh-sankaradas/aws/blob/main/05-IAM/README.md) | Created IAM user and group, configured EC2 read-only permissions, and tested access |
 ## Tools
 AWS (EC2, VPC), Linux, Git
