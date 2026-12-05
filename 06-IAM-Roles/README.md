@@ -23,8 +23,6 @@ Unlike IAM users, roles do not have permanent passwords or access keys.
 
 ## 3. Trust Policy
 
-The role uses the following trust relationship:
-
 - Trusted service: `ec2.amazonaws.com`
 - Action: `sts:AssumeRole`
 
@@ -50,8 +48,14 @@ This allows EC2 instances to assume the role and receive temporary credentials.
 
 The role was created and its permissions and trust relationship were verified.
 
-It was not attached to an EC2 instance or tested with an actual S3 request in this practical.
+It was not attached to an EC2 instance or tested with an actual S3 request.
 
-## 7. Conclusion
+## 7. Cleanup
+
+- Deleted the temporary role `EC2-S3-ReadOnly-Role` after completing the practical.
+- Verified the role was not attached to an EC2 instance.
+- Uploaded screenshots of the role permissions and trust policy to GitHub.
+
+## 8. Conclusion
 
 Successfully created an IAM Role that trusts the EC2 service and grants S3 read-only permissions. Learned how trust policies and permissions policies work together to provide secure access between AWS services.
