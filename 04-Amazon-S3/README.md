@@ -1,74 +1,64 @@
-# Amazon S3 – Practical
+# Amazon S3 – Storage and Static Website Hosting
 
-## 1. Objective
-Learn how to use Amazon S3 (Simple Storage Service) for cloud object storage, file management, versioning, static website hosting, and lifecycle management.
+## Objective
+Learn Amazon S3, object storage, storage classes, versioning, lifecycle management, Glacier restoration, and static website hosting.
 
-## 2. Bucket Creation
-- Created an S3 bucket in the AWS Mumbai region (`ap-south-1`).
-- Learned that a bucket is a container used to store objects.
-- Understood the difference between buckets, objects, and object keys.
+## 1. S3 Bucket Creation
+- Created an S3 bucket in AWS Mumbai (`ap-south-1`).
+- Explored bucket settings and permissions.
+- Uploaded sample objects.
 
-## 3. Uploading and Downloading Objects
-- Uploaded a sample file to the S3 bucket.
-- Downloaded the uploaded file successfully.
-- Verified that the downloaded file was accessible.
+## 2. Object Management
+- Uploaded files to S3.
+- Downloaded uploaded objects.
+- Verified object contents.
 
-## 4. S3 Storage Classes
-Explored the following storage classes:
+## 3. S3 Storage Classes
+Explored:
 - S3 Standard
-- S3 Standard-Infrequent Access
+- S3 Standard-IA
 - S3 Glacier Flexible Retrieval
 - S3 Intelligent-Tiering
 
-Moved a test object to S3 Glacier Flexible Retrieval and initiated a Standard retrieval restore.
+Changed a test object to S3 Glacier Flexible Retrieval.
 
-**Restore status:** In Progress at the time of documentation. The restore was not yet confirmed as completed.
+## 4. Glacier Restoration
+- Initiated a restore request using Standard retrieval.
+- Selected a temporary restoration period of 1 day.
+- Verified that restoration status changed to **Completed**.
+- Confirmed that the object remained in Glacier Flexible Retrieval.
 
 ## 5. S3 Versioning
 - Enabled bucket versioning.
-- Uploaded `version-test.txt` with Version 1 content.
-- Uploaded the same file again with Version 2 content.
-- Viewed both object versions using Show versions.
-- Downloaded the older version and verified its content.
-- Deleted the object normally and observed the delete marker.
-
-**Learning:** Versioning helps recover previous versions of objects. A normal delete creates a delete marker rather than permanently removing all versions.
+- Uploaded Version 1 and Version 2 of a test file.
+- Viewed and downloaded previous versions.
+- Tested deletion using a delete marker.
+- Verified that previous versions remained available.
 
 ## 6. Static Website Hosting
-- Created an `index.html` file.
-- Uploaded the file to the bucket.
 - Enabled static website hosting.
-- Configured `index.html` as the index document.
-- Initially encountered a 403 Forbidden error.
-- Temporarily disabled Block Public Access and configured a bucket policy granting public read access.
-- Opened the S3 website endpoint and verified that the website loaded successfully.
-
-**Security note:** After testing, removed the public bucket policy and enabled Block all public access again.
+- Uploaded an `index.html` file.
+- Configured the index document.
+- Temporarily configured public access and a bucket policy allowing `s3:GetObject`.
+- Successfully accessed the hosted website.
+- Removed the public bucket policy and restored Block Public Access.
 
 ## 7. Lifecycle Management
 - Created a lifecycle rule named `test-file-cleanup`.
-- Configured the rule with the prefix `lifecycle-test/`.
-- Selected Expire current versions of objects.
-- Set expiration to 1 day after object creation.
-- Enabled the lifecycle rule and later disabled it after the practical.
+- Applied the rule to the `lifecycle-test/` prefix.
+- Configured expiration of current object versions after 1 day.
+- Disabled the lifecycle rule after testing.
 
-**Learning:** Lifecycle rules automate object expiration and storage management. With versioning enabled, expiring a current version can create a delete marker while older versions remain stored.
-
-## 8. Security and Cleanup
-- Removed the public bucket policy after testing static website hosting.
+## 8. Cleanup and Security
+- Removed the public bucket policy.
 - Re-enabled all Block Public Access settings.
-- Disabled the test lifecycle rule.
-- Checked the Glacier restore status, which was still In Progress at the time of documentation.
+- Disabled the lifecycle rule.
+- Emptied the bucket, including object versions and delete markers.
+- Permanently deleted the S3 bucket after completing the practical.
 
-## 9. Key Learnings
-- Amazon S3 is an object storage service.
-- Buckets store objects in AWS.
-- Storage classes help manage storage costs and access requirements.
-- Versioning protects against accidental overwrites and deletions.
-- Static website hosting can serve HTML content.
-- Bucket policies control access to S3 objects.
-- Lifecycle rules automate object expiration and storage management.
-- Block Public Access helps protect private bucket data.
-
-## 10. Conclusion
-Successfully completed an Amazon S3 practical covering bucket creation, object management, storage classes, versioning, static website hosting, lifecycle rules, and bucket security.
+## Key Learnings
+- Understanding object storage in AWS.
+- Difference between S3 storage classes.
+- How Glacier restoration works.
+- How S3 versioning protects previous object versions.
+- How lifecycle rules automate object management
