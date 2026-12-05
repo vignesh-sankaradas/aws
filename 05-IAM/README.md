@@ -65,11 +65,12 @@ The IAM user could view EC2 instances but could not start them because the group
 - Never share passwords or access keys.
 - Grant only the permissions users require.
 - Use IAM groups to manage permissions efficiently.
-
+- 
 ## 7. Cleanup
 
-- Retained the IAM user and Developers group for continued AWS learning.
-- Kept the root account session available for administrative tasks.
+- Deleted the temporary IAM user `vignesh-learner` after completing the practical.
+- Deleted the `Developers` IAM group.
+- Kept the AWS Root account and its MFA configuration unchanged.
 - No additional EC2 resources were launched for this practical.
 
 ## 8. Conclusion
