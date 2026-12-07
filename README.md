@@ -11,4 +11,4 @@ Hands-on labs where I build things on AWS and document what I learn.
 | 05 | [IAM](https://github.com/vignesh-sankaradas/aws/tree/main/05-IAM) | Created IAM user and group, configured EC2 read-only permissions, and tested access |
 | 06 | [IAM Roles](https://github.com/vignesh-sankaradas/aws/tree/main/06-IAM-Roles) | Created an EC2 IAM role with S3 read-only permissions and verified trust relationships |
 | 07 | [NAT Gateway](https://github.com/vignesh-sankaradas/aws/tree/main/07-NAT-Gateway) | Configured NAT Gateway and verified private EC2 internet access through its Elastic IP |
-| 08 | Application Load Balancer | Configured an ALB to distribute HTTP traffic across two EC2 instances in different Availability Zones. |
+| 08 | [Application Load Balancer](08-Application-Load-Balancer/README.md) | Configured an ALB to distribute HTTP traffic across two EC2 instances in different Availability Zones. |
