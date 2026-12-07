@@ -13,3 +13,4 @@ Hands-on labs where I build things on AWS and document what I learn.
 | 07 | [NAT Gateway](https://github.com/vignesh-sankaradas/aws/tree/main/07-NAT-Gateway) | Configured NAT Gateway and verified private EC2 internet access through its Elastic IP |
 | 08 | [Application Load Balancer](08-Application-Load-Balancer/README.md) | Configured an ALB to distribute HTTP traffic across two EC2 instances in different Availability Zones. |
 | 09 | [EC2 Auto Scaling](./09-EC2-Auto-Scaling/) | Scaling EC2 instances automatically based on application demand using an Auto Scaling Group and Application Load Balancer |
+| 10 | [Amazon CloudWatch](./10-Amazon-CloudWatch/) | Monitoring EC2 CPU utilization, creating CloudWatch alarms, and configuring SNS email notifications |
