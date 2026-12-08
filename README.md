@@ -14,3 +14,4 @@ Hands-on labs where I build things on AWS and document what I learn.
 | 08 | [Application Load Balancer](08-Application-Load-Balancer/README.md) | Configured an ALB to distribute HTTP traffic across two EC2 instances in different Availability Zones. |
 | 09 | [EC2 Auto Scaling](./09-EC2-Auto-Scaling/) | Scaling EC2 instances automatically based on application demand using an Auto Scaling Group and Application Load Balancer |
 | 10 | [Amazon CloudWatch](./10-Amazon-CloudWatch/) | Monitoring EC2 CPU utilization, creating CloudWatch alarms, and configuring SNS email notifications |
+| 11 | [Amazon Route 53](./11-Amazon-Route-53/) | DNS management, hosted zones, A/CNAME/TXT records, and weighted routing policies |
