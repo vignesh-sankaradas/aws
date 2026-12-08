@@ -15,3 +15,4 @@ Hands-on labs where I build things on AWS and document what I learn.
 | 09 | [EC2 Auto Scaling](./09-EC2-Auto-Scaling/) | Scaling EC2 instances automatically based on application demand using an Auto Scaling Group and Application Load Balancer |
 | 10 | [Amazon CloudWatch](./10-Amazon-CloudWatch/) | Monitoring EC2 CPU utilization, creating CloudWatch alarms, and configuring SNS email notifications |
 | 11 | [Amazon Route 53](./11-Amazon-Route-53/) | DNS management, hosted zones, A/CNAME/TXT records, and weighted routing policies |
+| 12 | [AWS CloudFormation](./12-AWS-CloudFormation/) | Infrastructure as Code (IaC), YAML templates, automated EC2 deployment, and stack management |
