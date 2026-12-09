@@ -17,3 +17,4 @@ Hands-on labs where I build things on AWS and document what I learn.
 | 11 | [Amazon Route 53](./11-Amazon-Route-53/) | DNS management, hosted zones, A/CNAME/TXT records, and weighted routing policies |
 | 12 | [AWS CloudFormation](./12-AWS-CloudFormation/) | Infrastructure as Code (IaC), YAML templates, automated EC2 deployment, and stack management |
 | 13 | [AWS Systems Manager](./13-AWS-Systems-Manager/) | EC2 management using Session Manager and Run Command without SSH access |
+| 14 | [AWS Backup](./14-AWS-Backup/) | Backup plans, EBS on-demand backups, recovery points, restore testing, and cleanup |
