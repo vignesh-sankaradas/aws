@@ -18,3 +18,4 @@ Hands-on labs where I build things on AWS and document what I learn.
 | 12 | [AWS CloudFormation](./12-AWS-CloudFormation/) | Infrastructure as Code (IaC), YAML templates, automated EC2 deployment, and stack management |
 | 13 | [AWS Systems Manager](./13-AWS-Systems-Manager/) | EC2 management using Session Manager and Run Command without SSH access |
 | 14 | [AWS Backup](./14-AWS-Backup/) | Backup plans, EBS on-demand backups, recovery points, restore testing, and cleanup |
+| 15 | [AWS Config](./15-AWS-Config/) | Configuration recording, resource inventory, configuration history, and security compliance using the restricted-ssh rule |
