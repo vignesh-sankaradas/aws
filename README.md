@@ -19,3 +19,4 @@ Hands-on labs where I build things on AWS and document what I learn.
 | 13 | [AWS Systems Manager](./13-AWS-Systems-Manager/) | EC2 management using Session Manager and Run Command without SSH access |
 | 14 | [AWS Backup](./14-AWS-Backup/) | Backup plans, EBS on-demand backups, recovery points, restore testing, and cleanup |
 | 15 | [AWS Config](./15-AWS-Config/) | Configuration recording, resource inventory, configuration history, and security compliance using the restricted-ssh rule |
+| 16 | [AWS CloudTrail](./16-AWS-CloudTrail/) | Account activity monitoring, management events, trail creation, and S3 log delivery |
