@@ -21,3 +21,4 @@ Hands-on labs where I build things on AWS and document what I learn.
 | 15 | [AWS Config](./15-AWS-Config/) | Configuration recording, resource inventory, configuration history, and security compliance using the restricted-ssh rule |
 | 16 | [AWS CloudTrail](./16-AWS-CloudTrail/) | Account activity monitoring, management events, trail creation, and S3 log delivery |
 | 17 | [Amazon EFS](./17-Amazon-EFS/) | Shared file storage across multiple EC2 instances using Amazon Elastic File System |
+| 18 | [AWS CLI](./18-AWS-CLI/) | AWS CLI installation, authentication, resource inspection, and S3 file upload/download using PowerShell |
