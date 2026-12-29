@@ -22,3 +22,4 @@ Hands-on labs where I build things on AWS and document what I learn.
 | 16 | [AWS CloudTrail](./16-AWS-CloudTrail/) | Account activity monitoring, management events, trail creation, and S3 log delivery |
 | 17 | [Amazon EFS](./17-Amazon-EFS/) | Shared file storage across multiple EC2 instances using Amazon Elastic File System |
 | 18 | [AWS CLI](./18-AWS-CLI/) | AWS CLI installation, authentication, resource inspection, and S3 file upload/download using PowerShell |
+| 19 | [EC2 User Data](./19-EC2-User-Data/) | Automated EC2 web server setup using User Data scripts to install Apache and deploy a custom webpage |
